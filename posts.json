@@ -4,7 +4,7 @@
             {
                 "id": 1,
                 "date": "May 14, 2026",
-                "img": "https://unsplash.com/photos/a-close-up-of-a-machine-with-wires-attached-to-it-DX0YfVfjljk",
+                "img": "/imgs/posts/jakub-zerdzicki-DX0YfVfjljk-unsplash.jpg",
                 "title": "Seven slicer settings that make very print better",
                 "author": "Cam Langley",
                 "tag": "development",
@@ -13,7 +13,7 @@
             {
                 "id": 2,
                 "date": "May 12, 2026",
-                "img": "https://unsplash.com/photos/spools-of-colorful-filament-for-3d-printing-MzLDrWp3NYc",
+                "img": "/imgs/posts/jakub-zerdzicki-MzLDrWp3NYc-unsplash.jpg",
                 "title": "A practical guide to choosing your first filament",
                 "author": "Eveline Eads",
                 "tag": "materials",
@@ -22,7 +22,7 @@
             {
                 "id": 3,
                 "date": "May 8, 2026",
-                "img": "https://unsplash.com/photos/white-plastic-chair-on-white-table-Yc9ROfBvWEw",
+                "img": "/imgs/posts/andrea-g-Yc9ROfBvWEw-unsplash.jpg",
                 "title": "Five ways to make cleaner architectural models",
                 "author": "Robina Bullard",
                 "tag": "design",
@@ -31,7 +31,7 @@
             {
                 "id": 4,
                 "date": "May 2, 2026",
-                "img": "https://unsplash.com/photos/a-3d-printer-sitting-inside-of-a-glass-case-3VCcpyr2Alg",
+                "img": "/imgs/posts/snapmaker-3d-printer-3VCcpyr2Alg-unsplash.jpg",
                 "title": "What to know before your first print",
                 "author": "Bert Ashton",
                 "tag": "tips",
