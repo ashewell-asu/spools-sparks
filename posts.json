@@ -1,0 +1,98 @@
+{
+    "posts": {
+        "recent": [
+            {
+                "id": 1,
+                "date": "May 14, 2026",
+                "img": "https://unsplash.com/photos/a-close-up-of-a-machine-with-wires-attached-to-it-DX0YfVfjljk",
+                "title": "Seven slicer settings that make very print better",
+                "author": "Cam Langley",
+                "tag": "development",
+                "description": "Most failed prints can be traced to a handful of settings. Here is what layer height, walls, temperature, speed, and support actually change."
+            },
+            {
+                "id": 2,
+                "date": "May 12, 2026",
+                "img": "https://unsplash.com/photos/spools-of-colorful-filament-for-3d-printing-MzLDrWp3NYc",
+                "title": "A practical guide to choosing your first filament",
+                "author": "Eveline Eads",
+                "tag": "materials",
+                "description": "PLA, PETG, ABS, or something filled with fibers? Start with the material your part actually needs."
+            },
+            {
+                "id": 3,
+                "date": "May 8, 2026",
+                "img": "https://unsplash.com/photos/white-plastic-chair-on-white-table-Yc9ROfBvWEw",
+                "title": "Five ways to make cleaner architectural models",
+                "author": "Robina Bullard",
+                "tag": "design",
+                "description": "Small changes to scale, orientation, and wall thickness can make presentation models feel considered."
+            },
+            {
+                "id": 4,
+                "date": "May 2, 2026",
+                "img": "https://unsplash.com/photos/a-3d-printer-sitting-inside-of-a-glass-case-3VCcpyr2Alg",
+                "title": "What to know before your first print",
+                "author": "Bert Ashton",
+                "tag": "tips",
+                "description": "A straightforward look at setups, settings, supports,models, and software that can build a safe workflow."
+            }
+        ],
+        "featured": [
+            {
+                "id": 1,
+                "date": "April 28 , 2026",
+                "img": "https://unsplash.com/photos/a-cardboard-box-filled-with-lots-of-trash-T51qqWfSMKg",
+                "title": "Can recycled filament deliver reliable parts?",
+                "author": "Eveline Eads",
+                "tag": "materials",
+                "description": "We compare finish, strength, and consistency across a new generation of reclaimed materials."
+            },
+            {
+                "id": 2,
+                "date": "April 21, 2026",
+                "img": "https://unsplash.com/photos/woman-holding-colorful-beaded-necklace-in-workshop-Wy8TplyckJc",
+                "title": "Inside a designer’s rapid prototyping process",
+                "author": "Robina Bullard",
+                "tag": "design",
+                "description": "From rough foam model to functional print: one product designer shares every useful iteration."
+            },
+            {
+                "id": 3,
+                "date": "April 18, 2026",
+                "img": "https://unsplash.com/photos/man-in-white-dress-shirt-sitting-in-front-of-computer-DkAEPVsK2_8",
+                "title": "Building an articulated hand, one joint at a time",
+                "author": "Harold Peters",
+                "tag": "engineering",
+                "description": "How print-in-place mechanisms turn a complex assembly into one remarkably simple build."
+            }
+            ,{
+                "id": 4,
+                "date": "April 10, 2026",
+                "img": "https://unsplash.com/photos/black-and-silver-electronic-device-HsefvbLbNWc",
+                "title": "The settings behine a smoother first layer",
+                "author": "Cam Langley",
+                "tag": "development",
+                "description": "A closer look at bed leveling, temperature, flow, and the small adjustments that matter."
+            },
+            {
+                "id": 5,
+                "date": "April 4, 2026",
+                "img": "https://unsplash.com/photos/several-colorful-decorations-are-displayed-on-a-counter-mxj5EDMY7vg",
+                "title": "Nine useful objects worth printing at home",
+                "author": "Huxley Bissette",
+                "tag": "objects",
+                "description": "Thoughtful organizers, planters, and tools that solve small problems without adding clutter."
+            },
+            {
+                "id": 6,
+                "date": "March 29, 2026",
+                "img": "https://unsplash.com/photos/white-and-gray-diamond-on-black-surface-pikP0UyB7I0",
+                "title": "Why layer lines belong in the final design",
+                "author": "Robina Bullard",
+                "tag": "design",
+                "description": "Designers are embracing the evidence of making instead of sanding every surface smooth."
+            }
+        ]
+    }
+}
