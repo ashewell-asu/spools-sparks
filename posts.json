@@ -3,7 +3,7 @@
         {
             "id": 1,
             "date": "May 14, 2026",
-            "img": "/imgs/posts/jakub-zerdzicki-DX0YfVfjljk-unsplash.jpg",
+            "img": "imgs/posts/jakub-zerdzicki-DX0YfVfjljk-unsplash.jpg",
             "alt": "placeholder",
             "title": "Seven slicer settings that make very print better",
             "author": "Cam Langley",
@@ -13,7 +13,7 @@
         {
             "id": 2,
             "date": "May 12, 2026",
-            "img": "/imgs/posts/jakub-zerdzicki-MzLDrWp3NYc-unsplash.jpg",
+            "img": "imgs/posts/jakub-zerdzicki-MzLDrWp3NYc-unsplash.jpg",
             "alt": "placeholder",
             "title": "A practical guide to choosing your first filament",
             "author": "Eveline Eads",
@@ -23,7 +23,7 @@
         {
             "id": 3,
             "date": "May 8, 2026",
-            "img": "/imgs/posts/tom-claes-1M7_12ynKG8-unsplash.jpg",
+            "img": "imgs/posts/tom-claes-1M7_12ynKG8-unsplash.jpg",
             "alt": "placeholder",
             "title": "Five ways to make cleaner architectural models",
             "author": "Robina Bullard",
@@ -33,7 +33,7 @@
         {
             "id": 4,
             "date": "May 2, 2026",
-            "img": "/imgs/posts/snapmaker-3d-printer-3VCcpyr2Alg-unsplash.jpg",
+            "img": "imgs/posts/snapmaker-3d-printer-3VCcpyr2Alg-unsplash.jpg",
             "alt": "placeholder",
             "title": "What to know before your first print",
             "author": "Bert Ashton",
@@ -45,7 +45,7 @@
         {
             "id": 1,
             "date": "April 28 , 2026",
-            "img": "/imgs/posts/productivity-garden-T51qqWfSMKg-unsplash.jpg",
+            "img": "imgs/posts/productivity-garden-T51qqWfSMKg-unsplash.jpg",
             "alt": "placeholder",
             "title": "Can recycled filament deliver reliable parts?",
             "author": "Eveline Eads",
@@ -55,7 +55,7 @@
         {
             "id": 2,
             "date": "April 21, 2026",
-            "img": "/imgs/posts/snapmaker-3d-printer-Wy8TplyckJc-unsplash.jpg",
+            "img": "imgs/posts/snapmaker-3d-printer-Wy8TplyckJc-unsplash.jpg",
             "alt": "placeholder",
             "title": "Inside a designer's rapid prototyping process",
             "author": "Robina Bullard",
@@ -65,7 +65,7 @@
         {
             "id": 3,
             "date": "April 18, 2026",
-            "img": "/imgs/posts/tom-claes-DkAEPVsK2_8-unsplash.jpg",
+            "img": "imgs/posts/tom-claes-DkAEPVsK2_8-unsplash.jpg",
             "alt": "placeholder",
             "title": "Building an articulated hand, one joint at a time",
             "author": "Harold Peters",
@@ -75,7 +75,7 @@
         ,{
             "id": 4,
             "date": "April 10, 2026",
-            "img": "/imgs/posts/kadir-celep-HsefvbLbNWc-unsplash.jpg",
+            "img": "imgs/posts/kadir-celep-HsefvbLbNWc-unsplash.jpg",
             "alt": "placeholder",
             "title": "The settings behine a smoother first layer",
             "author": "Cam Langley",
@@ -85,7 +85,7 @@
         {
             "id": 5,
             "date": "April 4, 2026",
-            "img": "/imgs/posts/snapmaker-3d-printer-mxj5EDMY7vg-unsplash.jpg",
+            "img": "imgs/posts/snapmaker-3d-printer-mxj5EDMY7vg-unsplash.jpg",
             "alt": "placeholder",
             "title": "Nine useful objects worth printing at home",
             "author": "Huxley Bissette",
@@ -95,7 +95,7 @@
         {
             "id": 6,
             "date": "March 29, 2026",
-            "img": "/imgs/posts/jakub-zerdzicki-W_SYA5yU9p8-unsplash.jpg",
+            "img": "imgs/posts/jakub-zerdzicki-W_SYA5yU9p8-unsplash.jpg",
             "alt": "placeholder",
             "title": "Why layer lines belong in the final design",
             "author": "Robina Bullard",
