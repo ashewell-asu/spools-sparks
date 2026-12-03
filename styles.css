@@ -904,7 +904,7 @@ main {
 }
 
 .darkMode .bestFor .top p, .darkMode .setup .top p {
-    color: var(--green-muted);
+    color: var(--green-light);
 }
 
 .bestFor p, .setup p {
