@@ -674,7 +674,7 @@ main {
 
 .darkMode .ui-widget-content .ui-tabs-nav .ui-state-default a:hover {
     background-color: var(--green-light);
-    color: var(--background);
+    color: var(--text);
 }
 
 .ui-widget-content .ui-tabs-nav .ui-state-default:first-of-type a:hover {
@@ -683,10 +683,18 @@ main {
     border-top-left-radius: var(--radius);
 }
 
+.darkMode .ui-widget-content .ui-tabs-nav .ui-state-default:first-of-type a:hover {
+    color: var(--text);
+}
+
 .ui-widget-content .ui-tabs-nav .ui-state-default:last-of-type a:hover {
     background-color: var(--green-light);
     color: var(--background);
     border-bottom-left-radius: var(--radius);
+}
+
+.darkMode .ui-widget-content .ui-tabs-nav .ui-state-default:last-of-type a:hover {
+    color: var(--text);
 }
 
 #types .tabs li:first-of-type {
@@ -720,10 +728,17 @@ main {
     transition: var(--transition-colors);
 }
 
+.ui-widget-content .ui-tabs-nav .ui-state-active .ui-tabs-anchor {
+    color: var(--background);
+}
+
+.darkMode .ui-widget-content .ui-tabs-nav .ui-state-active .ui-tabs-anchor {
+    color: var(--text);
+}
+
 .ui-widget-content .ui-tabs-nav .ui-state-active:first-of-type a:hover {
     background-color: var(--green-medium);
     border-top-left-radius: var(--radius);
-    color: #000000;
 }
 
 .ui-widget-content .ui-tabs-nav .ui-state-active a:hover {
@@ -738,7 +753,6 @@ main {
 .ui-widget-content .ui-tabs-nav .ui-state-active:last-of-type a:hover {
     background-color: var(--green-medium);
     border-top-left-radius: 0px;
-    color: #000000;
 }
 
 .ui-tabs-vertical .ui-tabs-nav li.ui-tabs-active { 
