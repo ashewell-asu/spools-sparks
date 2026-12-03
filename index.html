@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        
+        <link rel="stylesheet" href="/jquery-ui-1.14.2.custom/jquery-ui.structure.min.css">
+        <link rel="stylesheet" href="/jquery-ui-1.14.2.custom/jquery-ui.theme.min.css"> 
+        <link rel="stylesheet" href="styles.css">
+
+        <script src="/jquery-ui-1.14.2.custom/external/jquery/jquery.js" defer></script>
+        <!-- <script src="/jquery-4.1.0.js" defer></script> -->
+        <script src="/jquery-ui-1.14.2.custom/jquery-ui.min.js" defer></script>
+        <script src="/slick-1.8.1/slick/slick.js" defer></script>
+        <script src="scripts.js" defer></script>
+        
+        <title>Spools &amp; Sparks</title>
+    </head>
+    <body>
+        <header>
+            <div class="siteLogo">
+                <div class="logo">
+                    <svg fill="currentColor" version="1.1" id="Capa_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 266.135 266.135" xml:space="preserve" stroke-width="0" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M192.74,69.067c-2.035-5.479-8.13-8.267-13.613-6.263c-0.243,0.09-24.958,8.93-76.52,9.209 C57.153,72.247,22.52,60.912,21.919,60.71c-5.556-1.877-11.563,1.113-13.435,6.659c-1.872,5.551,1.108,11.571,6.654,13.442 c1.522,0.515,37.371,12.422,85.967,12.422c0.536,0,1.077,0,1.613-0.005c55.897-0.306,82.71-10.131,83.818-10.545 C192.004,80.625,194.77,74.543,192.74,69.067z"></path> 
+                        <path d="M192.74,99.243c-2.035-5.479-8.13-8.272-13.613-6.263c-0.243,0.091-24.958,8.93-76.52,9.212 C57.153,102.43,22.52,91.087,21.919,90.885c-5.556-1.872-11.563,1.113-13.435,6.662c-1.872,5.551,1.108,11.568,6.654,13.439 c1.522,0.516,37.371,12.425,85.967,12.425c0.536,0,1.077,0,1.613-0.005c55.897-0.308,82.71-10.134,83.818-10.548 C192.004,110.795,194.77,104.719,192.74,99.243z"></path> 
+                        <path d="M179.126,123.15c-0.243,0.09-24.958,8.93-76.52,9.206c-45.547,0.073-80.082-11.104-80.688-11.306 c-5.556-1.872-11.563,1.113-13.435,6.659c-1.872,5.553,1.108,11.568,6.654,13.437c1.522,0.523,37.365,12.422,85.952,12.422 c0.541,0,1.083,0,1.628,0c55.897-0.305,82.71-10.128,83.818-10.553c5.468-2.051,8.233-8.124,6.203-13.603 C190.705,123.935,184.61,121.146,179.126,123.15z"></path> 
+                        <path d="M15.144,204.76c1.522,0.518,37.365,12.422,85.952,12.422c0.541,0,1.082,0,1.628-0.005 c55.898-0.3,82.705-10.128,83.824-10.542c5.463-2.057,8.223-8.13,6.192-13.608c-2.029-5.474-8.119-8.254-13.607-6.266 c-0.249,0.093-24.959,8.927-76.52,9.207c-0.5,0.005-0.987,0.005-1.481,0.005c-44.778,0-78.612-11.112-79.207-11.309 c-5.556-1.87-11.563,1.118-13.435,6.658C6.618,196.879,9.598,202.886,15.144,204.76z"></path> 
+                        <path d="M0.005,32.483c0,5.856,3.997,13.22,9.421,15.431c12.821,5.225,40.242,12.8,91.249,12.658 c50.05,0.143,78.011-7.609,91.153-12.831c5.442-2.165,9.518-9.396,9.518-15.252V20.041c0-1.326-0.249-2.465-0.652-3.441 c0-0.018,0.021-0.028,0.021-0.044c0-7.493-44.791-13.566-100.044-13.566C45.42,2.989,0.632,9.063,0.632,16.556 c0,0.011,0.015,0.034,0.015,0.044C0.243,17.576,0,18.71,0,20.036v12.448H0.005z M100.675,12.056c20.247,0,36.661,3.229,36.661,7.2 c0,3.982-16.415,7.2-36.661,7.2c-20.254,0-36.661-3.218-36.661-7.2C64.015,15.285,80.421,12.056,100.675,12.056z"></path> 
+                        <path d="M201.346,235.057v-12.448c0-5.856-4.241-8.445-9.725-6.379c-14.137,5.308-43.921,13.82-90.946,14.576 c-47.02-0.756-76.81-9.269-90.946-14.576c-5.483-2.066-9.724,0.522-9.724,6.379v12.448c0,5.856,3.997,13.22,9.421,15.426 c12.821,5.22,40.242,12.801,91.249,12.661c50.05,0.14,78.011-7.607,91.153-12.837 C197.276,248.143,201.346,240.913,201.346,235.057z"></path> 
+                        <path d="M213.592,215.132c1.372,28.174,33.674,44.506,37.35,46.276c1.481,0.715,3.045,1.046,4.578,1.046 c3.945,0,7.726-2.206,9.553-5.991c2.553-5.261,0.348-11.604-4.914-14.156c-6.845-3.335-24.74-14.897-25.383-28.205 c-2.609-53.78-32.777-61.848-50.522-61.879c-0.006,0-0.011,0-0.016,0c-1.491,0-2.91,0.321-4.194,0.87 c-0.311,0.083-0.616,0.124-0.917,0.232c-0.243,0.089-24.958,8.933-76.52,9.207c-45.547,0.472-80.082-11.106-80.688-11.304 c-5.556-1.869-11.563,1.118-13.435,6.659c-1.872,5.551,1.108,11.567,6.654,13.432c1.522,0.519,37.365,12.428,85.952,12.428 c0.541,0,1.083,0,1.628-0.005c51.72-0.285,78.49-8.705,83.088-10.289C193.734,173.645,211.708,176.332,213.592,215.132z"></path>
+                    </svg>
+                </div>
+                <div id="siteName">
+                    <a href="index.html"><h1>Spools &amp; Sparks</h1></a>
+                </div>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">Blog</a></li>
+                    <li><a href="#">About</a></li>
+                    <li class="toggleMode">
+                        <label for="switcher" class="modeContainer">
+                            <input class="toggle" type="checkbox" id="switcher" name="switcher">
+                            <span class="modeDot"></span>
+                        </label>
+                        <p class="modeLight">Light</p>
+                        <p class="modeDark">Dark</p>
+                    </li>
+                    <li><a href="#contact" id="contactUs">Contact Us</a></li>
+                </ul>
+            </nav>
+        </header>
+        <main>
+            <section id="hero">
+                <h2 class="hidden">Hero Section</h2>
+                <div class="heroContainer">
+                    <div class="heroCarousel">
+                        <article class="heroCard">
+                            <div class="heroContent">
+                                <div class="heroTextContent">
+                                    <div class="contentTag">
+                                        <p class="tag">tips</p>
+                                        <p class="contentDate">June 4, 2026</p>
+                                    </div>
+                                    <div class="heroText">
+                                        <h2 class="heroTitle">How 3D printing will change the future</h2>
+                                        <p class="heroDesc">Faster iteration, local manufacturing, and materials made for a circular economy are moving 3D printing far beyond the prototype.</p>
+                                    </div>
+                                    <button class="more">Read More</button>
+                                </div>
+                                <div class="heroImg">
+                                    <img src="/imgs/hero/jakub-zerdzicki-MtO8S9yazeU-unsplash.jpg" alt="placeholder">
+                                </div>
+                            </div>
+                        </article>
+                        <article class="heroCard">
+                            <div class="heroContent">
+                                <div class="heroTextContent">
+                                    <div class="contentTag">
+                                        <p class="tag">Engineering</p>
+                                        <p class="contentDate">June 2, 2026</p>
+                                    </div>
+                                    <div class="heroText">
+                                        <h2 class="heroTitle">Printed mechanisms that move straight off the bed</h2>
+                                        <p class="heroDesc">Print-in-place joints, hinges, and assemblies are changing how designers approach complex mechanical objects and functional prototypes.</p>
+                                    </div>
+                                    <button class="more">Read More</button>
+                                </div>
+                                <div class="heroImg">
+                                    <img src="/imgs/hero/tom-claes-1M7_12ynKG8-unsplash.jpg" alt="placeholder">
+                                </div>
+                            </div>
+                        </article>
+                        <article class="heroCard">
+                            <div class="heroContent">
+                                <div class="heroTextContent">
+                                    <div class="contentTag">
+                                        <p class="tag">design</p>
+                                        <p class="contentDate">May 28, 2026</p>
+                                    </div>
+                                    <div class="heroText">
+                                        <h2 class="heroTitle">From a rough idea to a finished object</h2>
+                                        <p class="heroDesc">A thoughtful workflow connects sketching, CAD, test prints, and material decisions without turning every project into a long process.</p>
+                                    </div>
+                                    <button class="more">Read More</button>
+                                </div>
+                                <div class="heroImg">
+                                    <img src="/imgs/hero/snapmaker-3d-printer-PTttkdv-Kfk-unsplash.jpg" alt="placeholder">
+                                </div>
+                            </div>
+                        </article>
+                    </div>
+                    <div class="heroControls">
+                        <div class="heroDots"></div>
+                        <div class="heroCount">
+                            <span class="currentSlide">1</span>
+                            <span>/</span>
+                            <span class="totalSlides">1</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <section id="filamentType">
+                <h2>Filament types used in 3D printing</h2>
+                <div id="types">
+                    <ul class="tabs">
+                        <li><a href="#standard">Standard & Beginner Friendly Filament</a></li>
+                        <li><a href="#flexible">Flexible Filaments</a></li>
+                        <li><a href="#highPerformance">Engineering & High-Performance Filaments</a></li>
+                        <li><a href="#composite">Composite & Specialty Filaments</a></li>
+                        <li><a href="#support">Support & Special-Purpose Filaments</a></li>
+                    </ul>
+                    <div id="standard" class="tabContent">
+                        <h3>Standard & Beginner Friendly Filament</h3>
+                        <ul>
+                            <li class="opener" data-dialog="#dialog1">ABS (Acrylonitrile Butadiene Styrene)</li>
+                            <li class="opener" data-dialog="#dialog2">ASA Filament</li>
+                            <li class="opener" data-dialog="#dialog3">PLA (Polylactic Acid)</li>
+                            <li class="opener" data-dialog="#dialog4">PETG (Polyethylene Terephthalate Glycol)</li>
+                        </ul>
+                    </div>
+                    <div id="flexible" class="tabContent">
+                        <h3>Flexible Filament</h3>
+                        <ul>
+                            <li class="opener" data-dialog="#dialog5">TPE (Thermoplastic Elastomer)</li>
+                            <li class="opener" data-dialog="#dialog6">TPU (Thermoplastic Polyurethane)</li>
+                        </ul>
+                    </div>
+                    <div id="highPerformance" class="tabContent">
+                        <h3>Engineering & High-Performance Filaments</h3>
+                        <ul>
+                            <li class="opener" data-dialog="#dialog7">Nylon (Polyamide)</li>
+                            <li class="opener" data-dialog="#dialog8">Polycarbonate (PC)</li>
+                            <li class="opener" data-dialog="#dialog9">PEEK</li>
+                            <li class="opener" data-dialog="#dialog10">PEI (Ultem)</li>
+                        </ul>
+                    </div>
+                    <div id="composite" class="tabContent">
+                        <h3>Composite & Specialty Filaments</h3>
+                        <ul>
+                            <li class="opener" data-dialog="#dialog11">Carbon Fiber Reinforced Filament</li>
+                            <li class="opener" data-dialog="#dialog12">Glass Fiber Reinforced Filament</li>
+                            <li class="opener" data-dialog="#dialog13">Wood-Filled Filament</li>
+                            <li class="opener" data-dialog="#dialog14">Metal-Filled Filament</li>
+                            <li class="opener" data-dialog="#dialog15">Glow-in-the-Dark Filament</li>
+                            <li class="opener" data-dialog="#dialog16">Silk PLA</li>
+                        </ul>
+                    </div>
+                    <div id="support" class="tabContent">
+                        <h3>Support & Special-Purpose Filaments</h3>
+                        <ul>
+                            <li class="opener" data-dialog="#dialog17">HIPS (High Impact Polystyrene)</li>
+                            <li class="opener" data-dialog="#dialog18">PVA (Water-Soluble Support)</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+            <section id="dialogBoxes">
+                <h2 class="hidden">Filament Information</h2>
+            </section>
+            <section id="postsRecent">
+                <h2 class="hidden">Recent Posts</h2>          
+            </section>
+            <section id="postFeatured">
+                <h2 class="hidden">Popular Posts</h2>
+            </section>
+            <section id="FAQ">
+                <h2>3D Printing FAQs</h2>
+                <div class="accordion">
+                    <article class="question" id="question1">
+                        <div class="questionContainer">
+                            <h3  class="qTitle">How I know which settings to use for the filament I'm using?</h3>
+                            <div class="qIcon">
+                                <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" stroke-width="0" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M6 12H18M12 6V18" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                                </svg>
+                            </div>
+                            <div class="qIconClose">
+                                <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" stroke-width="0" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M6 12L18 12" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                                </svg>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="answer">
+                        <h4 class="hidden">Answer</h4>
+                        <p>Most printer manufacturers program presets for each filament type that the printer can automatically use. You can also manually enter the filament type in the selected software that converts 3D models to code 3D printers can read(slicer) before printing.</p>
+                    </article>
+                    <article class="question" id="question2">
+                        <div class="questionContainer">
+                            <h3  class="qTitle">How long does a typical 3D print take?</h3>
+                            <div class="qIcon">
+                                <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" stroke-width="0" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M6 12H18M12 6V18" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                                </svg>
+                            </div>
+                            <div class="qIconClose">
+                                <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" stroke-width="0" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M6 12L18 12" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                                </svg>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="answer">
+                        <h4 class="hidden">Answer</h4>
+                        <p>Small objects may take 30 minutes to a few hours, while detailed or functional parts can take a full day or longer. Model size, layer height, print speed, infill, and supports all affect the final time.</p>
+                    </article>
+                    <article class="question" id="question3">
+                        <div class="questionContainer">
+                            <h3  class="qTitle">Is 3D printing expensive to get into?</h3>
+                            <div class="qIcon">
+                                <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" stroke-width="0" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M6 12H18M12 6V18" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                                </svg>
+                            </div>
+                            <div class="qIconClose">
+                                <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" stroke-width="0" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M6 12L18 12" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                                </svg>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="answer">
+                        <h4 class="hidden">Answer</h4>
+                        <p>Entry-level printers and a spool of PLA are relatively affordable. Plan for a few basic tools and occasional replacement parts, but most everyday prints use only a small amount of material.</p>
+                    </article>
+                    <article class="question" id="question4">
+                        <div class="questionContainer">
+                            <h3  class="qTitle">Do I need to know how to model objects in CAD to start printing?</h3>
+                            <div class="qIcon">
+                                <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" stroke-width="0" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M6 12H18M12 6V18" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                                </svg>
+                            </div>
+                            <div class="qIconClose">
+                                <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" stroke-width="0" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M6 12L18 12" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                                </svg>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="answer">
+                        <h4 class="hidden">Answer</h4>
+                        <p>No. There are thousands of ready-to-print models are available online, usually 3D printer manufacturers have websites with an online marketplace with free downloadable models. When you are ready to make custom objects, beginner-friendly tools such as Tinkercad or simple parametric CAD workflows are approachable places to start.</p>
+                    </article>
+                    <article class="question" id="question5">
+                        <div class="questionContainer">
+                            <h3  class="qTitle">Why do prints fail or detach from the build plate?</h3>
+                            <div class="qIcon">
+                                <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" stroke-width="0" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M6 12H18M12 6V18" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                                </svg>
+                            </div>
+                            <div class="qIconClose">
+                                <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" stroke-width="0" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M6 12L18 12" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                                </svg>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="answer">
+                        <h4 class="hidden">Answer</h4>
+                        <p>The most common causes are an incorrect first-layer height, an unclean or uneven build plate, unsuitable temperatures, drafts, or printing too quickly. Start by cleaning and leveling the bed, then inspect the first layer closely.</p>
+                    </article>
+                    <article class="question" id="question6">
+                        <div class="questionContainer">
+                            <h3  class="qTitle">Is it safe to run a 3D printer indoors?</h3>
+                            <div class="qIcon">
+                                <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" stroke-width="0" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M6 12H18M12 6V18" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                                </svg>
+                            </div>
+                            <div class="qIconClose">
+                                <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" stroke-width="0" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M6 12L18 12" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                                </svg>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="answer">
+                        <h4 class="hidden">Answer</h4>
+                        <p>Best practice is to use the printer in a well-ventilated space and follow the material maker’s safety guidance. PLA is generally easier to manage indoors, while materials such as ABS and resin need more deliberate ventilation and handling.</p>
+                    </article>
+                </div>
+                <div class="divider"></div>
+            </section>
+            <section id="contact">
+                <div class="contactWrapper">
+                    <div class="title">
+                        <h2>Get our stories delivered from to your inbox weekly.</h2>
+                    </div>
+                    <div class="email">
+                        <input type="email" id="email" name="email">
+                        <button class="emailSub">Get Started</button>
+                    </div>
+                    <div class="response">
+                        <p>You'll start getting stories tomorrow if you sign up by 9PM today. If you sign up later, you will start receiving them the following day.</p>
+                    </div>
+                </div>
+            </section>
+        </main>
+        <footer>
+            <p>&copy; <span>2026</span> Spools &amp; Sparks. All Rights Reserved. | Images from Unsplash | Privacy Policy </p>
+        </footer>
+    </body>
+</html>

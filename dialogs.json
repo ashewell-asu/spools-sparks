@@ -1,0 +1,185 @@
+{
+    "dialog": [
+        {
+            "id": 1,
+            "img": "/imgs/dialogs/abs_filament.jpg",
+            "alt": "placeholder",
+            "title": "ABS (Acrylonitrile Butadiene Styrene)",
+            "description": "ABS is one of the most popular types of filament for 3D printing as it is strong and heat-resistant, although it can only be used in a 3D printer with a heated bed in a controlled environment. An ABS filament is a great option if you're creating automotive components or functional parts. However, this filament type is prone to warping and produces an odor during printing.",
+            "bestFor": "Functional Parts",
+            "setup": "Heating bed required",
+            "safety": "VOC stands for “Volatile Organic Compound.” These compounds have low boiling points and are easily released as vapor or gas. Some are harmless, while others can be toxic. Certain 3D printing materials—including ABS filament and some resins—emit VOCs, so print in a controlled, well-ventilated environment."
+        },
+        {
+            "id": 2,
+            "img": "/imgs/dialogs/asa_filament.jpg",
+            "alt": "placeholder",
+            "title": "ASA Filament",
+            "description": "ASA filament is ideal for outdoor models as it’s UV-resistant, while having similar benefits to ABS. You’ll want to use this type of 3D printer filament when making garden fixtures, exterior enclosures, or models intended to be used extensively outside.",
+            "bestFor": "Outdoor Functional Parts",
+            "setup": "Heating bed required",
+            "safety": "VOC stands for “Volatile Organic Compound.” These compounds have low boiling points and are easily released as vapor or gas. Some are harmless, while others can be toxic. Certain 3D printing materials—including ASA filament and some resins—emit VOCs, so print in a controlled, well-ventilated environment."
+        },
+        {
+            "id": 3,
+            "img": "/imgs/dialogs/pla_filament.jpg",
+            "alt": "placeholder",
+            "title": "PLA (Polylactic Acid)",
+            "description": "PLA is the most commonly used filament for 3D printers. It’s eco-friendly and easy to print with low warping, making it ideal for newcomers to the world of 3D printing. This type of filament does not require an enclosure, making it suitable for most printer models. While it’s ideal for prototypes and decorative items, PLA has low heat resistance and becomes brittle under stress.",
+            "bestFor": "Prototypes & Indoor Items",
+            "setup": "Heating bed required",
+            "safety": "VOC stands for “Volatile Organic Compound.” These compounds have low boiling points and are easily released as vapor or gas. Some are harmless, while others can be toxic. PLA releases lactide, a VOC, when heated. While generally considered non-toxic in low concentrations, some individuals may experience respiratory irritation or other health effects with prolonged or high-level exposure."
+        },
+        {
+            "id": 4,
+            "img": "/imgs/dialogs/petg_filament.jpg",
+            "alt": "placeholder",
+            "title": "PETG (Polyethylene Terephthalate Glycol)",
+            "description": "PETG is a filament that offers the best of both worlds, providing a similar strength to ABS with the same ease of use as PLA. It also requires a heated bed and a controlled environment and is one of the best 3D print filaments for beginners, known for being moisture-resistant with strong layer adhesion.",
+            "bestFor": "Functional/Mechanical Parts",
+            "setup": "Heating bed required",
+            "safety": "VOC stands for “Volatile Organic Compound.” These compounds have low boiling points and are easily released as vapor or gas. Some are harmless, while others can be toxic. PETG tends to produce fewer emissions, reducing potential health risks, yet they are still possible."
+        },
+        {
+            "id": 5,
+            "img": "/imgs/dialogs/tpe_filament.jpg",
+            "alt": "placeholder",
+            "title": "TPE (Thermoplastic Elastomer)",
+            "description": "TPE is a different type of 3D print filament as it is softer and more elastic, making it popular for industrial appliances and creating flexible tubing or specialized mechanical components. This filament is typically only used by professionals or on an industrial level.",
+            "bestFor": "Functional/Mechanical Parts",
+            "setup": "Heating bed required",
+            "safety": "VOC stands for “Volatile Organic Compound.” These compounds have low boiling points and are easily released as vapor or gas. TPE emissions include chemicals that may cause respiratory irritation, headaches, and dizziness in poorly ventilated environments. Proper ventilation is advised when printing with TPE to reduce exposure to VOCs."
+        },
+        {
+            "id": 6,
+            "img": "/imgs/dialogs/tpu_filament.jpg",
+            "alt": "placeholder",
+            "title": "TPU (Thermoplastic Polyurethane)",
+            "description": "TPU is a highly flexible filament and one of the most popular for 3D printed phone cases, as it is shock-absorbent. It’s also a great option for wearable items, seals, and gaskets, but can be more difficult to use than PLA, making it better suited for more experienced users.",
+            "bestFor": "Functional/Mechanical Parts",
+            "setup": "Heating bed required",
+            "safety": "VOC stands for “Volatile Organic Compound.” These compounds have low boiling points and are easily released as vapor or gas. TPU emissions include chemicals that may cause respiratory irritation, headaches, and dizziness in poorly ventilated environments. Proper ventilation is advised when printing with TPU to reduce exposure to VOCs."
+        },
+        {
+            "id": 7,
+            "img": "/imgs/dialogs/nylon_filament.jpg",
+            "alt": "placeholder",
+            "title": "Nylon (Polyamide)",
+            "description": "Nylon, also known as polyamide, is one of the best 3D print filaments due to its durability and wear resistance, making it suitable for functional parts. Its slight flexibility makes it ideal for creating functional mechanical parts, including gears and hinges. However, it is known for easily absorbing moisture.",
+            "bestFor": "Mechanical/Impact Resistant Parts",
+            "setup": "Heating bed required",
+            "safety": "VOC stands for “Volatile Organic Compound.” These compounds have low boiling points and are easily released as vapor or gas. Nylon filament emits toxic fumes and gases, that can be harmful if the 3D printer does not have an air filtration unit. In the 3D printing process, the melting of plastic releases ‘caprolactam’, which can cause adverse reactions if not used correctly."
+        },
+        {
+            "id": 8,
+            "img": "/imgs/dialogs/pc_filament.jpg",
+            "alt": "placeholder",
+            "title": "Polycarbonate (PC)",
+            "description": "Polycarbonate is a high-heat-resistant filament that is typically used for structural components due to its strong impact resistance. This type of filament requires a higher nozzle temperature, which is worth considering when choosing to use it for your 3D model.",
+            "bestFor": "Impact Resistant Parts",
+            "setup": "Heating bed required",
+            "safety": "VOC stands for “Volatile Organic Compound.” These compounds have low boiling points and are easily released as vapor or gas. Polycarbonate filament emits toxic fumes and gases with low ordor, that can be harmful if the 3D printer does not have an air filtration unit, which can cause adverse reactions if not used correctly."
+        }
+        ,
+        {
+            "id": 9,
+            "img": "/imgs/dialogs/peek_filament.jpg",
+            "alt": "placeholder",
+            "title": "PEEK",
+            "description": "PEEK is an industrial-grade, high-performance material that offers extreme heat and chemical resistance. You’ll typically only see this type of filament used on an industrial level, especially for medical and aerospace equipment.",
+            "bestFor": "Impact & Heat Resistant Parts",
+            "setup": "Heating bed required",
+            "safety": "VOC stands for “Volatile Organic Compound.” These compounds have low boiling points and are easily released as vapor or gas. PEEK filament emits toxic fumes and gases, that can be harmful if the 3D printer does not have an air filtration unit."
+        },
+        {
+            "id": 10,
+            "img": "/imgs/dialogs/pei_filament.jpg",
+            "alt": "placeholder",
+            "title": "PEI (Ultem)",
+            "description": "PEI is one of the most popular 3D printing filament types and is designed for extreme environments. This high-performance thermoplastic is flame-resistant, making it ideal for aerospace and industrial applications.",
+            "bestFor": "Aerospace/Industrial Parts",
+            "setup": "Heating bed required",
+            "safety": "VOC stands for “Volatile Organic Compound.” These compounds have low boiling points and are easily released as vapor or gas. PEI filament emits toxic fumes and gases, that can be harmful if the 3D printer does not have an air filtration unit."
+        },
+        {
+            "id": 11,
+            "img": "/imgs/dialogs/carbon_filament.jpg",
+            "alt": "placeholder",
+            "title": "Carbon Fiber Reinforced Filament",
+            "description": "Carbon Fiber Reinforced Filament is used for lightweight appliances and has high stiffness, reducing the likelihood of warping. It can be used with a hardened nozzle to create RC parts, structural prints, or components for drones.",
+            "bestFor": "Functional Parts",
+            "setup": "Heating bed required",
+            "safety": "VOC stands for “Volatile Organic Compound.” These compounds have low boiling points and are easily released as vapor or gas. Carbon Fiber Reinforced Filament emits toxic fumes, solid particulates, and airborne fragments, that can be harmful if the 3D printer does not have the right air filtration and ventilation."
+        },
+        {
+            "id": 12,
+            "img": "/imgs/dialogs/glass_filament.jpg",
+            "alt": "placeholder",
+            "title": "Glass Fiber Reinforced Filament",
+            "description": "Glass fiber reinforced filament has enhanced strength, improved durability, and rigidity. It’s typically used for reinforced prototypes and mechanical parts.",
+            "bestFor": "Reinforced Prototype Parts",
+            "setup": "Heating bed required",
+            "safety": "VOC stands for “Volatile Organic Compound.” These compounds have low boiling points and are easily released as vapor or gas. Glass Fiber Reinforced Filament emits toxic fumes, solid particulates, and airborne fragments, that can be harmful if the 3D printer does not have the right air filtration and ventilation. Sanding or machining cured parts can release glass dust."
+        },
+        {
+            "id": 13,
+            "img": "/imgs/dialogs/wood_filament.jpg",
+            "alt": "placeholder",
+            "title": "Wood-Filled Filament",
+            "description": "This filament contains real wood fibers, making it sandable and stainable for decorative and artistic pieces.",
+            "bestFor": "Decorative Items",
+            "setup": "Heating bed required",
+            "safety": "VOC stands for “Volatile Organic Compound.” These compounds have low boiling points and are easily released as vapor or gas. Wood-filled filament emits fumes, solid particulates, and smoke, that can be harmful if the 3D printer does not have the right air filtration and ventilation. While pleasant to some, inhaling wood-smoke compounds can irritate airways and eyes."
+        },
+        {
+            "id": 14,
+            "img": "/imgs/dialogs/metal_filament.jpg",
+            "alt": "placeholder",
+            "title": "Metal-Filled Filament",
+            "description": "A type of 3D printer filament that offers a metallic finish and a heavier feel. It can also be polished, making it suitable for sculptures and display models.",
+            "bestFor": "Decorative Items",
+            "setup": "Heating bed required",
+            "safety": "VOC stands for “Volatile Organic Compound.” These compounds have low boiling points and are easily released as vapor or gas. Metal-filled filament emits fumes that can be harmful if the 3D printer does not have the right air filtration and ventilation."
+        },
+        {
+            "id": 15,
+            "img": "/imgs/dialogs/glow_filament.jpg",
+            "alt": "placeholder",
+            "title": "Glow-in-the-Dark Filament",
+            "description": "This 3D printer filament contains phosphorescent additives, giving it a luminous effect as it absorbs and emits light. It’s a great option for projects like safety markers and novelty prints.",
+            "bestFor": "Decorative Items/Safety Markers",
+            "setup": "Heating bed required",
+            "safety": "VOC stands for “Volatile Organic Compound.” These compounds have low boiling points and are easily released as vapor or gas. Glow-in-the-Dark filament emits fumes that can be harmful if the 3D printer does not have the right air filtration and ventilation."
+        },
+        {
+            "id": 16,
+            "img": "/imgs/dialogs/silk_filament.jpg",
+            "alt": "placeholder",
+            "title": "Silk PLA",
+            "description": "Silk PLA has a glossy surface finish and smooth appearance compared to regular PLA, making it popular for decorative models and display prints.",
+            "bestFor": "Decorative Prints",
+            "setup": "Heating bed required",
+            "safety": "VOC stands for “Volatile Organic Compound.” These compounds have low boiling points and are easily released as vapor or gas. Silk PLA filament emits fumes that can be harmful if the 3D printer does not have the right ventilation."
+        },
+        {
+            "id": 17,
+            "img": "/imgs/dialogs/pva_filament.jpg",
+            "alt": "placeholder",
+            "title": "PVA (Water-Soluble Support)",
+            "description": "PVA is a dissolvable filament that is used as support material for complex 3D models. It requires a dual extrusion setup and is best used by more experienced hobbyists.",
+            "bestFor": "Complex Prints with Overhangs",
+            "setup": "Heating bed required",
+            "safety": "VOC stands for “Volatile Organic Compound.” These compounds have low boiling points and are easily released as vapor or gas. PVA filament emits fumes that can be harmful if the 3D printer does not have the right ventilation."
+        },
+        {
+            "id": 18,
+            "img": "/imgs/dialogs/hips_filament.jpg",
+            "alt": "placeholder",
+            "title": "HIPS (High Impact Polystyrene)",
+            "description": "HIPS is another dissolvable support option, typically used alongside ABS for engineering appliances. It’s lightweight and dissolves in limonene.",
+            "bestFor": "Complex Prints with Overhangs",
+            "setup": "Heating bed required",
+            "safety": "VOC stands for “Volatile Organic Compound.” These compounds have low boiling points and are easily released as vapor or gas. PVA filament emits toxic fumes and gasses that can be harmful if the 3D printer does not have the right air filtration and ventilation."
+        }
+    ]
+}
